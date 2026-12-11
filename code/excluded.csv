@@ -1,0 +1,18 @@
+category,reason
+restaurant,Food delivery already runs through Uber Eats
+casual_eatery,Food delivery already runs through Uber Eats (bakeries and chocolatiers are scored separately)
+fast_food_restaurant,Food delivery already runs through Uber Eats
+coffee_shop,Food delivery already runs through Uber Eats
+cafe,Food delivery already runs through Uber Eats
+liquor_store,Alcohol is usually not allowed in same-day courier sends
+beer_wine_spirits_store,Alcohol is usually not allowed in same-day courier sends
+wine_wholesaler,Alcohol is usually not allowed in same-day courier sends
+tobacco_shop,Tobacco and vape products left out
+smoke_and_vape_store,Tobacco and vape products left out
+cannabis_dispensary,Cannabis cannot be sent
+pharmacy,Medicines left out on purpose
+medical_supply_store,Health items left out on purpose
+hearing_aid_store,Health items left out on purpose
+adult_store,Left out on purpose
+fireworks_store,Fireworks cannot be sent
+shipping_or_delivery_service,Other delivery firms are competitors or partners not customers

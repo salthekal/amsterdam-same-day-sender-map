@@ -1,0 +1,12 @@
+{
+  "places_in_city": 84851,
+  "places_kept": 71797,
+  "places_scored_above_zero": 23486,
+  "likely_senders": 8861,
+  "expected_senders": 9385.9,
+  "cells": 1106,
+  "cells_with_any_place": 766,
+  "top10pct_cells": 111,
+  "share_expected_in_top10pct": 0.689,
+  "top10pct_area_km2": 27.8
+}

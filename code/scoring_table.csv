@@ -1,0 +1,131 @@
+category,segment,score,reason
+florist,Gifts and flowers,0.9,Same-day bouquets to a home or office address
+floral_designer,Gifts and flowers,0.8,Arrangements for events and offices
+flowers_and_gifts_store,Gifts and flowers,0.85,Gifts sent to someone else the same day
+gift_shop,Gifts and flowers,0.7,Gifts bought in store and sent to a friend
+custom_cakes_shop,Gifts and flowers,0.8,Cakes for a birthday or office party that day
+bakery,Gifts and flowers,0.45,Cake and pastry orders for offices; most sales are walk-in
+chocolatier,Gifts and flowers,0.65,Chocolate gift boxes sent the same day
+party_supply_store,Gifts and flowers,0.5,Last-minute party items
+candle_store,Gifts and flowers,0.5,Small gift items
+trophy_store,Gifts and flowers,0.5,Trophies and plaques needed for an event date
+jewelry_store,Fashion and alterations,0.65,High value small items; repairs back to customers
+jewelry_manufacturer,Fashion and alterations,0.6,Pieces to shops and private buyers
+jewelry_and_watches_manufacturer,Fashion and alterations,0.6,Pieces to shops and private buyers
+sewing_and_alterations,Fashion and alterations,0.75,Altered clothes back to the customer
+tailor,Fashion and alterations,0.75,Altered clothes back to the customer
+dry_cleaning,Fashion and alterations,0.7,Cleaned clothes back to homes and hotels
+laundry_service,Fashion and alterations,0.5,Pick-up and return of laundry
+designer_clothing,Fashion and alterations,0.6,Sold or reserved items sent to a buyer
+fashion_boutique,Fashion and alterations,0.6,Sold or reserved items sent to a buyer
+clothing_store,Fashion and alterations,0.55,Online and phone orders; size swaps
+womens_clothing_store,Fashion and alterations,0.55,Online and phone orders; size swaps
+mens_clothing_store,Fashion and alterations,0.55,Online and phone orders; size swaps
+childrens_clothing_store,Fashion and alterations,0.5,Online and phone orders
+fashion_and_apparel_store,Fashion and alterations,0.5,Online and phone orders
+fashion_accessories_store,Fashion and alterations,0.5,Small items to buyers
+leather_goods_store,Fashion and alterations,0.5,Small items and repairs
+lingerie_store,Fashion and alterations,0.5,Small items to buyers
+shoe_store,Fashion and alterations,0.45,Size swaps and online orders
+eyewear_store,Fashion and alterations,0.5,Finished glasses back to the customer
+second_hand_clothing_store,Fashion and alterations,0.45,Items sold online to local buyers
+sportswear_store,Fashion and alterations,0.45,Online orders
+apparel_manufacturer,Fashion and alterations,0.5,Samples to shops and studios
+mobile_phone_repair,Repair and tech,0.75,Repaired phones back to the customer
+it_service_and_computer_repair,Repair and tech,0.65,Laptops and parts to and from clients
+electronics_repair_shop,Repair and tech,0.7,Repaired items back to the customer
+watch_repair_service,Repair and tech,0.7,Repaired watches back to the customer
+key_and_locksmith,Repair and tech,0.6,Spare keys handed over across the city
+camera_and_photography_store,Repair and tech,0.55,Rentals and parts to photographers
+audio_visual_equipment_store,Repair and tech,0.5,Rental and spare parts
+computer_store,Repair and tech,0.5,Parts and accessories ordered by phone
+electronics_store,Repair and tech,0.45,Accessories ordered by phone or online
+mobile_phone_store,Repair and tech,0.4,Accessories and replacement phones
+mobile_phone_accessory_store,Repair and tech,0.45,Small items
+printing_service,Documents and print,0.8,Prints and signage needed today
+commercial_printer,Documents and print,0.7,Proofs and finished prints to clients
+screen_printing_service,Documents and print,0.55,Finished merchandise to clients
+t_shirt_printing_service,Documents and print,0.55,Finished merchandise to clients
+3d_printing_service,Documents and print,0.6,Prototypes to clients
+sign_making,Documents and print,0.6,Signs needed for a launch or event
+attorney_or_law_firm,Documents and print,0.55,Signed originals and documents
+legal_service,Documents and print,0.5,Signed originals and documents
+translation_service,Documents and print,0.5,Sworn translations on paper
+real_estate_agent,Documents and print,0.55,Keys and contracts between offices and homes
+apartment_agent,Documents and print,0.55,Keys handed to new tenants
+property_management,Documents and print,0.6,Keys and fobs to tenants and contractors
+architect,Documents and print,0.35,Plans and models to clients
+art_restoration_service,Documents and print,0.5,Restored works back to owners
+hotel,Hotels and short stays,0.6,Items left behind by guests; deliveries to guests
+bed_and_breakfast,Hotels and short stays,0.35,Items left behind by guests
+lodging,Hotels and short stays,0.35,Items left behind by guests
+e_commerce_service,Online sellers and offices,0.6,Small online sellers offering same-day delivery in the city
+coworking_space,Online sellers and offices,0.45,Many small firms sending samples and documents
+video_film_production,Online sellers and offices,0.45,Drives and kit between sets and studios
+marketing_agency,Online sellers and offices,0.25,Samples and printed material to clients
+advertising_agency,Online sellers and offices,0.25,Samples and printed material to clients
+public_relations,Online sellers and offices,0.45,Press samples to journalists and creators
+talent_agency,Online sellers and offices,0.3,Documents and samples
+publisher,Online sellers and offices,0.35,Books and proofs to authors and press
+photography_service,Online sellers and offices,0.2,Prints and drives to clients
+graphic_designer,Online sellers and offices,0.2,Proofs and prints to clients
+corporate_or_business_office,Online sellers and offices,0.15,Documents and IT kit to staff working from home
+information_technology_company,Online sellers and offices,0.15,Laptops to new staff working from home
+professional_service,Online sellers and offices,0.15,Documents and small items
+business_consulting,Online sellers and offices,0.1,Documents
+interior_design,Home and interiors,0.45,Samples and small items to clients
+home_goods_store,Home and interiors,0.45,Small home items ordered by phone
+linen_store,Home and interiors,0.45,Small home items
+lighting_store,Home and interiors,0.35,Lamps and parts
+hardware_store,Home and interiors,0.45,Parts needed by a tradesperson today
+nursery_and_gardening_store,Home and interiors,0.4,Plants as gifts and to offices
+framing_store,Books art and hobby,0.65,Framed work back to the customer
+art_gallery,Books art and hobby,0.55,Sold works to buyers in the city
+auction_house,Books art and hobby,0.6,Won lots to local buyers
+antique_store,Books art and hobby,0.5,Sold items to local buyers
+artist_studio,Books art and hobby,0.35,Works and prints to buyers
+bookstore,Books art and hobby,0.45,Orders and gifts
+vinyl_record_store,Books art and hobby,0.4,Orders to local buyers
+music_and_dvd_store,Books art and hobby,0.35,Orders to local buyers
+comic_books_store,Books art and hobby,0.35,Orders to local buyers
+arts_crafts_and_hobby_store,Books art and hobby,0.4,Supplies ordered by phone
+art_supply_store,Books art and hobby,0.45,Supplies for students and studios
+craft_store,Books art and hobby,0.35,Supplies ordered by phone
+fabric_store,Books art and hobby,0.35,Fabric for makers
+toys_and_games_store,Books art and hobby,0.5,Gifts sent to children's parties
+musical_instrument_and_pro_audio_store,Books art and hobby,0.45,Parts and repaired instruments
+cheese_shop,Specialty food,0.55,Gift boxes and office orders
+health_food_store,Specialty food,0.3,Orders for regular customers
+organic_grocery_store,Specialty food,0.3,Orders for regular customers
+butcher_shop,Specialty food,0.3,Orders for regular customers
+fishmonger,Specialty food,0.25,Orders for restaurants and regulars
+caterer,Events,0.45,Small orders and forgotten items on event day
+party_and_event_planning,Events,0.5,Last-minute items for events
+event_or_party_service,Events,0.4,Last-minute items for events
+wedding_planning,Events,0.5,Last-minute items for weddings
+audiovisual_equipment_rental,Events,0.55,Kit to venues on the day
+event_technology_service,Events,0.45,Kit to venues on the day
+party_equipment_rental,Events,0.35,Smaller rental items
+photo_booth_rental,Events,0.35,Props and prints
+cosmetics_and_fragrance_store,Beauty and pets,0.45,Gifts and orders
+beauty_supply_store,Beauty and pets,0.4,Supplies for salons
+beauty_product_supplier,Small suppliers,0.5,Stock to salons the same day
+animal_and_pet_store,Beauty and pets,0.45,Food and supplies to regular customers
+b2b_dental_lab,Small suppliers,0.75,Crowns and moulds to dental practices the same day
+wholesaler,Small suppliers,0.4,Urgent top-up stock to shops and cafes
+supplier_or_distributor,Small suppliers,0.45,Urgent parts and stock
+electronic_equipment_supplier,Small suppliers,0.5,Urgent parts
+business_office_supplies_and_stationery,Small suppliers,0.5,Office supplies needed today
+laboratory_equipment_supplier,Small suppliers,0.5,Urgent lab parts
+printing_equipment_supplier,Small suppliers,0.45,Urgent parts
+cosmetic_products_manufacturer,Small suppliers,0.45,Samples and small orders
+textile_manufacturer,Small suppliers,0.35,Samples to studios
+vehicle_parts_store,Small suppliers,0.45,Parts to garages the same day
+office_supply_store,Small suppliers,0.5,Office supplies needed today
+sporting_goods_store,Other shops,0.45,Orders and gifts
+bike_store,Other shops,0.25,Parts to customers; bikes are usually too big
+department_store,Other shops,0.4,Phone and online orders
+shopping,Other shops,0.4,General shops; type unclear
+second_hand_store,Other shops,0.35,Items sold online to local buyers
+pop_up_store,Other shops,0.4,Orders to local buyers
+educational_supply_store,Other shops,0.4,Supplies for schools

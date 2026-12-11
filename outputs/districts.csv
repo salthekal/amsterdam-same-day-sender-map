@@ -1,0 +1,10 @@
+district,cells,expected_senders,likely_senders,cells_in_top10pct
+Centrum,30,2983.0,3081.0,26
+Zuid,72,1798.6000000000001,1928.0,27
+West,44,1259.45,1058.0,23
+Oost,123,1022.45,792.0,13
+Nieuw-West,150,840.4,794.0,5
+Noord,253,697.1,551.0,10
+Zuidoost,78,400.05,373.0,3
+Weesp,102,180.7,146.0,1
+Westpoort,112,173.15,118.0,3

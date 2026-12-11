@@ -1,0 +1,101 @@
+id,name,cat,segment,score,check
+76af20cf-92ac-4c54-ad5e-e9c78f393789,Studio Hotstuff Agency,art_gallery,Books art and hobby,0.55,unsure
+38ebf3c3-5797-45bb-bb67-b23f43a316e5,Monki,clothing_store,Fashion and alterations,0.55,right type
+b40a38de-719d-49d8-a199-ff6b83e61835,magazijn,art_gallery,Books art and hobby,0.55,right type
+01399e18-2a51-4c3f-864d-25c7da0691f3,Louweshoek,real_estate_agent,Documents and print,0.55,right type
+1bde5872-03b8-4cb3-8c9d-2442d7b569af,Zisalo,e_commerce_service,Online sellers and offices,0.6,right type
+42213a57-c524-44d0-b461-0afe941addc3,Burberry,womens_clothing_store,Fashion and alterations,0.55,right type
+99e61d22-144e-48f1-9fe9-906ffd77f845,Quiz-inn Horeca&bedrijfsentertainment,hotel,Hotels and short stays,0.6,wrong type
+99bc848c-96b2-4d96-942b-a8dbd0a064e9,Amsterdam Real Estate,real_estate_agent,Documents and print,0.55,right type
+f5a2cad4-d3b1-4075-b7e1-9226a03ffc78,rag & bone,clothing_store,Fashion and alterations,0.55,right type
+406ca58f-3bd5-479b-a959-cb1dd886e39c,Nieuwbouw Purmerend - Nieuwwonen,real_estate_agent,Documents and print,0.55,right type
+20f05510-ba5f-4cc3-b130-0f6b907b97af,Amsterdam Nieuwendijk (at),clothing_store,Fashion and alterations,0.55,right type
+a24ca40e-f202-4fde-a4dc-87d7db9bdd4f,Beurspassage,art_gallery,Books art and hobby,0.55,right type
+5d48ec0d-2a80-4dd0-916e-75807106d3b6,Intellectueel Eigendom Advocaten,attorney_or_law_firm,Documents and print,0.55,right type
+0fa86cdb-c053-4106-bfaa-32172bb15540,Studio The Faketory,art_gallery,Books art and hobby,0.55,right type
+d7f28569-1bdb-43cc-931a-f2e970a0780f,juweliergoldcenteramsterdam,jewelry_and_watches_manufacturer,Fashion and alterations,0.6,right type
+1024f6a0-0f77-4a23-8283-f794f9abf677,EuroTank Amsterdam,jewelry_and_watches_manufacturer,Fashion and alterations,0.6,wrong type
+12a35043-5d61-4b34-a6e9-7c0302910e26,Sell-my-house,real_estate_agent,Documents and print,0.55,right type
+2a19dac3-24bb-4e8a-a8b6-490da5eadfbd,Maurele,clothing_store,Fashion and alterations,0.55,right type
+686e1041-a16a-4621-b353-1f747ca514fc,Forest Flint,attorney_or_law_firm,Documents and print,0.55,right type
+8d8f68e2-91dc-40c0-beea-fcad3320b1d7,Gem Kingdom,jewelry_store,Fashion and alterations,0.65,right type
+b25b76f0-a463-40a1-a9da-0abdcd074c2c,Carhartt WIP Store,womens_clothing_store,Fashion and alterations,0.55,right type
+2a3c1f3f-6174-48a4-97c0-b1fa206f4b42,Atelier Ijburg,art_gallery,Books art and hobby,0.55,right type
+da26af68-cdd9-42d6-a93d-60bb956aac84,Studio Seven/Stichting Fresh Tracks,printing_service,Documents and print,0.8,unsure
+433156c7-c8cf-4b12-9eb6-d9b412469288,Incassocity,legal_service,Documents and print,0.5,right type
+3c3f8e80-30a0-444d-a191-3c1b28f0a1f6,Rentalpro,real_estate_agent,Documents and print,0.55,right type
+d7a6c0d4-fc09-41b4-befc-5bbf6fa040ce,Roeloflaw B.v.,attorney_or_law_firm,Documents and print,0.55,right type
+824f7b61-a20f-42a9-ae3c-d5755d22d4c4,"Heiligeweg 34, Amsterdam",clothing_store,Fashion and alterations,0.55,right type
+9e089431-7b60-4ff3-9072-14730f7cac82,Listings,real_estate_agent,Documents and print,0.55,right type
+50bae27a-4ff6-41e5-b0ea-731d8df10c9a,Carhartt Work in Progress,clothing_store,Fashion and alterations,0.55,right type
+486f91a9-37ea-43a3-878f-7a0bc6bbe673,The Bell Office Suites,hotel,Hotels and short stays,0.6,wrong type
+372928b4-112a-4062-b138-8f6771db181c,Zebregs & Roell Netsuke,antique_store,Books art and hobby,0.5,right type
+2ec7c461-34fa-48ef-8dbb-25c871a4ceb2,Pieces and Stones,gift_shop,Gifts and flowers,0.7,right type
+c820726b-8589-42d2-883c-f4ddd2f95453,Galerie Weesperzijde,art_gallery,Books art and hobby,0.55,right type
+3b3696cb-0e54-4e1a-9753-50356e7ebad5,La Rosa Curiosa,womens_clothing_store,Fashion and alterations,0.55,right type
+63412fb7-c51f-41bc-9cba-67c25a37be39,Ultraviolet,mens_clothing_store,Fashion and alterations,0.55,right type
+d51bb5d7-0bc8-4d7a-94fa-67669e38b64c,Gents,mens_clothing_store,Fashion and alterations,0.55,right type
+a4cd3f7a-1b80-43e2-808d-bb7cd5d171c2,Ynside,clothing_store,Fashion and alterations,0.55,right type
+a842167a-057b-40de-a7b4-c878cc158676,7 For All Mankind,clothing_store,Fashion and alterations,0.55,right type
+1577da55-30da-4edb-97ef-c4c9428836bb,Welcome Home,property_management,Documents and print,0.6,right type
+d89f91e0-87b9-44a0-84f3-e852c6b69841,Downtown dress up | atelier-boutique,womens_clothing_store,Fashion and alterations,0.55,right type
+64c282d2-6f9a-4cfa-b564-1ff5064945bb,"Laundry Launderette ""city Wash""",laundry_service,Fashion and alterations,0.5,right type
+6ac86b65-b0a4-4497-8347-72435cae9d48,Galerie Pien Rademakers,art_gallery,Books art and hobby,0.55,right type
+2470fa43-f0c3-4256-8fb5-abb771aec452,FLEXcon Europe Ltd,party_and_event_planning,Events,0.5,wrong type
+54ef7671-b1b2-4833-afcb-d75c767d7ce5,China Airlines,party_and_event_planning,Events,0.5,wrong type
+1a2d9396-8405-4c29-ac4b-8534450d06bb,YAYS Amsterdam Prince Island by Numa - Large 2 Bedroom Apartment with Sofa Bed,hotel,Hotels and short stays,0.6,right type
+968e9fdb-7201-4a63-a9cf-6d3394da223e,Yasmin Restaurant,hotel,Hotels and short stays,0.6,wrong type
+6f32bdd6-e3b4-42ef-8e6e-479dc1d7dc71,Chocolatesupply,chocolatier,Gifts and flowers,0.65,right type
+8694e8d7-72cd-4f30-9b63-c9b6071c11ef,"Dr. S. Perrick, Jurist",attorney_or_law_firm,Documents and print,0.55,right type
+a9f18567-3e55-47cb-9ce7-4548020a1689,Merryxmasshop Amsterdam,gift_shop,Gifts and flowers,0.7,right type
+1e543657-2b3c-4246-b14e-779398766e60,Vuurtoreneiland CV,hotel,Hotels and short stays,0.6,wrong type
+285e5bbb-6dc6-4691-aa6c-012385fd0657,Hotel Washington,hotel,Hotels and short stays,0.6,right type
+8b16194f-80bb-48fb-aaa0-992e48f18f35,Slotenmaker Amsterdam | Lorenzo's Slotenservice,key_and_locksmith,Repair and tech,0.6,right type
+db0f273f-f316-4446-8bd3-71220c36e013,Rappange Makelaardij B.V.,real_estate_agent,Documents and print,0.55,right type
+5cbe4f92-3045-4db1-a14f-84590b9bc1fd,KPN Toren,real_estate_agent,Documents and print,0.55,wrong type
+043f3d17-5f9a-46da-84f3-9e64b8c89030,Werk Amsterdam,fashion_boutique,Fashion and alterations,0.6,right type
+bb1142d1-6259-4e5d-8c10-c5879a96faad,Marrys Hostess,wedding_planning,Events,0.5,right type
+69eebd65-fed7-437f-8425-7e2e9e036f21,Sofitel Legend The Grand Amsterdam,hotel,Hotels and short stays,0.6,right type
+15be9b21-2bba-456d-b374-4db83126d5e1,Holzem Kantoorefficiency,business_office_supplies_and_stationery,Small suppliers,0.5,right type
+4d0680e4-fe24-4908-b24f-252b81ccb51b,Oogappeloptiek B.v.,eyewear_store,Fashion and alterations,0.5,right type
+840a26b5-fb69-43e9-9ade-1e08c5e9785c,Zilch,womens_clothing_store,Fashion and alterations,0.55,right type
+79ea3450-6ecd-4cdd-9489-961ed2808d2b,Ornis A. Gallery,art_gallery,Books art and hobby,0.55,right type
+f6642bc0-ca10-4f0c-a9ef-b444ab06e29b,Uno de 50,jewelry_store,Fashion and alterations,0.65,right type
+4f8c1b44-6dfd-4638-9d32-4d5933d44d7e,PLEINKAMER,art_gallery,Books art and hobby,0.55,right type
+25682584-ad87-48e5-bceb-8e5ce437e548,Pastrychef B.v.,e_commerce_service,Online sellers and offices,0.6,right type
+c9c694ea-b7b8-4ef2-a983-2f565578ec9e,Camping Cosmopolite,art_gallery,Books art and hobby,0.55,wrong type
+bbe0c854-6d30-4e4a-8c7b-ee49bae48229,Raymond De Bruijn Management,party_and_event_planning,Events,0.5,right type
+9f14d193-e9a4-4ced-9cba-aae603e5400a,Club Clothier,clothing_store,Fashion and alterations,0.55,right type
+c6e6562a-029b-48b6-b545-a352412fcf8f,Tenson,clothing_store,Fashion and alterations,0.55,right type
+8a8a01e5-19bc-4694-b05f-5b0fd2b55432,House Of Nk,womens_clothing_store,Fashion and alterations,0.55,right type
+711af8ab-fa46-48d6-9c41-fd7d800cacb1,The Legal Project,legal_service,Documents and print,0.5,right type
+ff138154-9795-4476-8056-2a3562fe3512,Het Algemeen Belang,legal_service,Documents and print,0.5,right type
+da5d3849-5ce2-4b6e-80f7-7ae55defc01a,We Are Labels,fashion_boutique,Fashion and alterations,0.6,right type
+a82c61e9-468d-49e8-8690-4c91b40e1451,Aanenverkoopmakelaar,real_estate_agent,Documents and print,0.55,right type
+a858c78c-c996-4a93-80d3-b778d5210db2,Fixers Amsterdam IJburg,mobile_phone_repair,Repair and tech,0.75,right type
+6a9a62ca-3430-49ed-aeb9-00d619dc382f,Overtoom 323,real_estate_agent,Documents and print,0.55,right type
+57d32639-0fa3-440a-8d6b-96397a619903,"Luxury Brand Amsterdam | Best Online Fashion Shopping Stores For Men & Women In Amsterdam | Shop | Buy Cloths, Shoes, Perfume",clothing_store,Fashion and alterations,0.55,right type
+8691e1db-1f8d-4441-a1db-0680566cdad7,L&a Natural Beauty,jewelry_store,Fashion and alterations,0.65,unsure
+1e036c00-714d-4b36-9050-f5ad49efdc93,Delair Vastgoedbeheer,property_management,Documents and print,0.6,right type
+c7fdc111-029a-4c89-a740-a7d94faa5362,Shofield,real_estate_agent,Documents and print,0.55,right type
+d0736302-d182-477c-8dec-b72ebeb74ae1,Six Advocaten,attorney_or_law_firm,Documents and print,0.55,right type
+7930b462-79dc-4583-bfcf-3d8b1fc1d3cb,Dental Passion,b2b_dental_lab,Small suppliers,0.75,right type
+61a35d73-96f8-4821-9ebe-deee5f026010,Jahaeraymakers Advocaten,attorney_or_law_firm,Documents and print,0.55,right type
+f0ae70e6-b7db-479f-b2d9-d867307a51d9,Canal view,hotel,Hotels and short stays,0.6,right type
+859ffbdd-81a6-4b27-aa82-c6b41ee5bf91,Tandberg Nethelands,party_and_event_planning,Events,0.5,unsure
+7bd7f805-5fd6-47ff-bd72-1acf8dcd1c08,Kramer Kunst & Antiek,antique_store,Books art and hobby,0.5,right type
+99f8e5c1-8ef4-4d13-ab6b-598be34f08b9,Ad Hoc Amsterdam,property_management,Documents and print,0.6,right type
+9385119d-fcca-46e0-9c86-31db7b53de84,Kesnich Advocatuur B.v.,attorney_or_law_firm,Documents and print,0.55,right type
+84ec9c54-8980-4c97-8815-321ff677c424,Hotel Rudolph,hotel,Hotels and short stays,0.6,right type
+4348658f-de07-40eb-bdb8-50587314903a,Juwelier De Vries B.v.,jewelry_store,Fashion and alterations,0.65,right type
+28dadb9f-9988-421d-9419-a3a634fd0a7a,Nue Mémoirs,lingerie_store,Fashion and alterations,0.5,right type
+aba486df-e07c-49d2-8d54-def6038d49b8,Htk Media B.v.,auction_house,Books art and hobby,0.6,wrong type
+e3c6ac19-3642-4c9b-abe0-380b7de63492,Amstelnest B&B,hotel,Hotels and short stays,0.6,right type
+28675920-fea8-487f-a4b5-cbe11e97941f,Hermosa Properties Bv,real_estate_agent,Documents and print,0.55,right type
+43f034ae-615f-4f7d-a2f1-51d7e1e88139,Doorkeys,real_estate_agent,Documents and print,0.55,right type
+1188c9cb-20ea-4e72-b052-a7cddfdc4f48,Leema Fashion,clothing_store,Fashion and alterations,0.55,right type
+f99e58fb-e189-447c-aaa4-3266ce3ebf4c,Kubus Noord,real_estate_agent,Documents and print,0.55,right type
+125cb899-c626-4476-83fa-e39ec2bca4c7,Arita House Amsterdam,art_gallery,Books art and hobby,0.55,right type
+d6b6ded7-6931-4ad2-94d0-8c18607c91a1,Star Meetlat,dry_cleaning,Fashion and alterations,0.7,right type
+31679573-aafa-4e18-8dd5-eab0520f4b34,Toon Advocaten B.v.,attorney_or_law_firm,Documents and print,0.55,right type
+8b87700c-bf63-455e-bd12-7ef5c67a8d6f,Matthijs Hanck Jewelry And Wedding Rings,jewelry_store,Fashion and alterations,0.65,right type
