@@ -1,0 +1,152 @@
+{
+ "travel_time_mode": "estimate",
+ "speed_kmh": 15.0,
+ "detour_factor": 1.3,
+ "minutes": 10,
+ "h3_resolution": 9,
+ "businesses_scored": 23486,
+ "expected_senders_total": 9385.9,
+ "hexes_occupied": 1345,
+ "hexes_total_with_ring": 2175,
+ "smoothing": {
+  "hexes_rank_moved_over_20": 1019,
+  "empty_hexes_filled_over_0_5": 304
+ },
+ "bootstrap_draws": 200,
+ "candidates": 300,
+ "coverage": {
+  "1": {
+   "optimised": 0.41,
+   "greedy_densest": 0.41,
+   "naive_circles": 0.4055,
+   "boot_p05": 0.408,
+   "boot_p95": 0.4125,
+   "speed_12": 0.3253,
+   "speed_18": 0.4688,
+   "detour_1.2": 0.4275,
+   "detour_1.4": 0.3755,
+   "marginal_gain": 0.41
+  },
+  "2": {
+   "optimised": 0.5202,
+   "greedy_densest": 0.4315,
+   "naive_circles": 0.4889,
+   "boot_p05": 0.5182,
+   "boot_p95": 0.5225,
+   "speed_12": 0.3581,
+   "speed_18": 0.5893,
+   "detour_1.2": 0.5424,
+   "detour_1.4": 0.4523,
+   "marginal_gain": 0.1102
+  },
+  "3": {
+   "optimised": 0.6374,
+   "greedy_densest": 0.4334,
+   "naive_circles": 0.4698,
+   "boot_p05": 0.6353,
+   "boot_p95": 0.6397,
+   "speed_12": 0.3937,
+   "speed_18": 0.689,
+   "detour_1.2": 0.6539,
+   "detour_1.4": 0.5479,
+   "marginal_gain": 0.1172
+  },
+  "4": {
+   "optimised": 0.7046,
+   "greedy_densest": 0.4402,
+   "naive_circles": 0.4797,
+   "boot_p05": 0.7024,
+   "boot_p95": 0.7068,
+   "speed_12": 0.4254,
+   "speed_18": 0.7536,
+   "detour_1.2": 0.7233,
+   "detour_1.4": 0.5748,
+   "marginal_gain": 0.0671
+  },
+  "5": {
+   "optimised": 0.747,
+   "greedy_densest": 0.4532,
+   "naive_circles": 0.5388,
+   "boot_p05": 0.745,
+   "boot_p95": 0.7493,
+   "speed_12": 0.5049,
+   "speed_18": 0.7854,
+   "detour_1.2": 0.7618,
+   "detour_1.4": 0.6442,
+   "marginal_gain": 0.0424
+  },
+  "6": {
+   "optimised": 0.7905,
+   "greedy_densest": 0.4532,
+   "naive_circles": 0.5756,
+   "boot_p05": 0.7885,
+   "boot_p95": 0.7926,
+   "speed_12": 0.5928,
+   "speed_18": 0.821,
+   "detour_1.2": 0.8032,
+   "detour_1.4": 0.7324,
+   "marginal_gain": 0.0436
+  }
+ },
+ "launch_size": 4,
+ "launch_plan": [
+  {
+   "hub_id": 1,
+   "neighbourhood": "Stadionbuurt",
+   "district": "Zuid",
+   "lat": 52.35071,
+   "lon": 4.85724,
+   "expected_senders": 1489.5,
+   "top_segments": "Documents and print; Fashion and alterations; Online sellers and offices",
+   "median_min": 7.0,
+   "p90_min": 9.3,
+   "couriers_send_rate_0.1": 12.4,
+   "couriers_send_rate_0.2": 24.8,
+   "couriers_send_rate_0.3": 37.2
+  },
+  {
+   "hub_id": 2,
+   "neighbourhood": "near Vogeldorp",
+   "district": "Noord",
+   "lat": 52.38429,
+   "lon": 4.92399,
+   "expected_senders": 913.9,
+   "top_segments": "Online sellers and offices; Documents and print; Fashion and alterations",
+   "median_min": 7.2,
+   "p90_min": 9.6,
+   "couriers_send_rate_0.1": 7.6,
+   "couriers_send_rate_0.2": 15.2,
+   "couriers_send_rate_0.3": 22.8
+  },
+  {
+   "hub_id": 3,
+   "neighbourhood": "near Rhijnspoorplein",
+   "district": "Oost",
+   "lat": 52.35786,
+   "lon": 4.90971,
+   "expected_senders": 2504.9,
+   "top_segments": "Fashion and alterations; Online sellers and offices; Documents and print",
+   "median_min": 7.2,
+   "p90_min": 9.8,
+   "couriers_send_rate_0.1": 20.9,
+   "couriers_send_rate_0.2": 41.7,
+   "couriers_send_rate_0.3": 62.6
+  },
+  {
+   "hub_id": 4,
+   "neighbourhood": "near Staatsliedenbuurt",
+   "district": "West",
+   "lat": 52.38191,
+   "lon": 4.87052,
+   "expected_senders": 2480.2,
+   "top_segments": "Fashion and alterations; Online sellers and offices; Documents and print",
+   "median_min": 7.7,
+   "p90_min": 9.8,
+   "couriers_send_rate_0.1": 20.7,
+   "couriers_send_rate_0.2": 41.3,
+   "couriers_send_rate_0.3": 62.0
+  }
+ ],
+ "covered_expected_senders_at_launch_size": 7388.5,
+ "share_of_occupied_hexes_covered": 0.3546
+}

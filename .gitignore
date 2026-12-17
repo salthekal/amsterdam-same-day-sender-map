@@ -1,2 +1,5 @@
 *.parquet
 __pycache__/
+data/
+*.graphml
+.env

@@ -1,0 +1,5 @@
+hub_id,neighbourhood,district,lat,lon,expected_senders,top_segments,median_min,p90_min,couriers_send_rate_0.1,couriers_send_rate_0.2,couriers_send_rate_0.3
+1,Stadionbuurt,Zuid,52.35071,4.85724,1489.5,Documents and print; Fashion and alterations; Online sellers and offices,7.0,9.3,12.4,24.8,37.2
+2,near Vogeldorp,Noord,52.38429,4.92399,913.9,Online sellers and offices; Documents and print; Fashion and alterations,7.2,9.6,7.6,15.2,22.8
+3,near Rhijnspoorplein,Oost,52.35786,4.90971,2504.9,Fashion and alterations; Online sellers and offices; Documents and print,7.2,9.8,20.9,41.7,62.6
+4,near Staatsliedenbuurt,West,52.38191,4.87052,2480.2,Fashion and alterations; Online sellers and offices; Documents and print,7.7,9.8,20.7,41.3,62.0
